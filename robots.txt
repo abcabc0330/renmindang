@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://renmindang.pages.dev/sitemap.xml

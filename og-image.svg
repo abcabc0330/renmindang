@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f1e8"/>
+  <rect x="72" y="72" width="1056" height="486" fill="none" stroke="#d9d0c0" stroke-width="2"/>
+  <rect x="72" y="72" width="8" height="486" fill="#a8342a"/>
+  <text x="140" y="270" font-family="serif" font-size="150" font-weight="600" fill="#1a1815" letter-spacing="18">仁民档</text>
+  <text x="146" y="360" font-family="serif" font-size="46" fill="#a8342a" letter-spacing="6">仁民爱物，把人间记下来。</text>
+  <text x="146" y="438" font-family="sans-serif" font-size="24" fill="#574f45">一份关于普通人的档案 · 人 / 手艺 / 地方 / 事物 / 声音</text>
+  <rect x="1030" y="470" width="62" height="62" fill="#a8342a"/>
+  <text x="1061" y="516" text-anchor="middle" font-family="serif" font-size="36" fill="#fff9f0">仁</text>
+</svg>
