@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://renmindang.pages.dev/sitemap.xml
+Sitemap: https://renmindang.com/sitemap.xml
